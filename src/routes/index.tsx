@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useMemo, useRef, useState } from "react";
-import couple1 from "@/assets/couple-1.jpg.asset.json";
-import couple2 from "@/assets/couple-2.jpg.asset.json";
-import couple3 from "@/assets/couple-3.jpg.asset.json";
-import couple4 from "@/assets/couple-4.jpg.asset.json";
+import couple1 from "@/assets/couple-1.jpg";
+import couple2 from "@/assets/couple-2.jpg";
+import couple3 from "@/assets/couple-3.jpg";
+import couple4 from "@/assets/couple-4.jpg";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -24,10 +24,10 @@ const LETTER = [
 ];
 
 const PHOTOS = [
-  { src: couple1.url, caption: "the peace signs" },
-  { src: couple2.url, caption: "silly & ours" },
-  { src: couple3.url, caption: "hand in hand" },
-  { src: couple4.url, caption: "quiet moments" },
+  { src: couple1, caption: "the peace signs" },
+  { src: couple2, caption: "silly & ours" },
+  { src: couple3, caption: "hand in hand" },
+  { src: couple4, caption: "quiet moments" },
 ];
 
 // Her birthday. Auto-rolls to next year once past.

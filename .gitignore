@@ -1,0 +1,8 @@
+node_modules
+dist
+.output
+.nitro
+.tanstack
+.netlify/functions-internal
+.netlify/edge-functions
+*.local
